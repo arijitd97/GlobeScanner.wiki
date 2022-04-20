@@ -1,6 +1,7 @@
 Welcome to the GlobeScanner wiki!
 
-Backend API Documentation:
+
+**Backend API Documentation:**
 
 1. **Signup** : Users can register as a tourist or guide to the application with their username, email, password and role(Tourist/Guide).
 
