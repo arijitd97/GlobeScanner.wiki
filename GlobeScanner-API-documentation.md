@@ -231,16 +231,19 @@ Tourists and guides will both have access to see their account profile.
 
 
 ***
+## Edit User Profile
 
+Tourists and guides will both have access to edit details on their account profile.
+
+
+***
 
 ## Book Packages
 
 Tourists can book any available tour package for a location.
 
 
-## Edit User Profile
-
-Tourists and guides will both have access to edit details on their account profile.
+***
 
 ## View Bookings
 
@@ -267,23 +270,19 @@ Tourists can see their booked packages on their profile.
         "error": "Error occured. Please try again."
      }
 
-
+***
 
 ## Fetch Own Packages
 
 Guides can see the packages they have added on their profile.
 
+***
 
 ## Add comments
 
 Tourists can add reviews of any tour packages that they have booked.
 
+***
 
-# View Bookings of Tourist
-## Success Response
- Code : 200 OK
-Example:
-{
-}
 
 
