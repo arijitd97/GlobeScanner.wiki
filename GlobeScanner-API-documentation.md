@@ -40,7 +40,7 @@ Users can register as a tourist or guide to the application with their username,
 
 ***
 
-## Login: 
+## Login 
 
 Users have to login with their email,password and role(Tourist/Guide) to the application.
  
