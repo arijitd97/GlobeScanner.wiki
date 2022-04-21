@@ -461,7 +461,12 @@ Tourists can add reviews of any tour packages that they have booked.
 
 Cooments for any package can be viewed by sending the packageId in request to server.
 
-![get_package_comments](https://user-images.githubusercontent.com/39860389/164367505-5884ca4a-99a8-4e77-a6ff-f6e3fb914665.png)
+> <img width="896" alt="Screen Shot 2022-04-21 at 1 16 41 AM" src="https://user-images.githubusercontent.com/56683039/164377371-a9ee2bba-fe97-4089-91b1-4c14023d66fa.png">
+
+
+**Output**
+> <img width="839" alt="Screen Shot 2022-04-21 at 1 16 05 AM" src="https://user-images.githubusercontent.com/56683039/164377192-0b61256f-4ab7-4599-944d-c6059e86e4f8.png">
+
 
 **Error responses for viewing comments:**
 
