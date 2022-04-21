@@ -203,7 +203,7 @@ Tourists/Guides can view tour packages available for the place they have searche
 
 ## Book Packages
 
-Tourists can book any available tour package for a location.
+Tourists can book any available tour package for a location. Based on the package selected by the tourist, the corresponding packageId will be sent in request to server.
 
 ![book_packages](https://user-images.githubusercontent.com/39860389/164369087-1e0f9317-0c10-42bb-985d-8122dc9c7963.png)
 
@@ -216,6 +216,13 @@ Tourists can book any available tour package for a location.
 
     }
 
+
+**Condition: When user is not a tourist.**
+
+    {
+       "error": "User needs to be a Guide. Please register as a Guide."
+
+    }
 
 
 **Condition: Unknown error**
