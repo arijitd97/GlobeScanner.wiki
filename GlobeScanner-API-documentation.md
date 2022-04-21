@@ -263,6 +263,18 @@ Guides can add tour packages for any location.
 
 ***
 
+## Fetch Own Packages
+
+Guides can see the packages they have added on their profile.
+> <img width="889" alt="Screen Shot 2022-04-21 at 12 43 11 AM" src="https://user-images.githubusercontent.com/56683039/164373645-7b2abf37-7b84-4aaf-b1b0-283998b17a3b.png">
+
+**Output**
+> <img width="537" alt="Screen Shot 2022-04-21 at 12 44 00 AM" src="https://user-images.githubusercontent.com/56683039/164373705-31c460ff-1307-4f63-b2b8-0245c2434594.png">
+
+
+
+
+***
 
 ## Search Packages
 
@@ -362,7 +374,7 @@ Tourists can see their booked packages on their profile. Based on the email extr
         "unauthorized"
      }
 
-**Condition: User needs to be a Tourist to view his bookings**
+**Condition: When user is not a tourist**
  
      {
         "error": "User needs to be a Tourist."
@@ -376,12 +388,6 @@ Tourists can see their booked packages on their profile. Based on the email extr
 
 ***
 
-## Fetch Own Packages
-
-Guides can see the packages they have added on their profile.
-
-
-***
 
 ## Add comments
 
