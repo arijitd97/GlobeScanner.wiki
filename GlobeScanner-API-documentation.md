@@ -239,7 +239,7 @@ Tourists can book any available tour package for a location. Based on the packag
 
 ## View Bookings
 
-Tourists can see their booked packages on their profile.
+Tourists can see their booked packages on their profile. Based on the email extracted from authorization token, a list of the corresponding booked packages are returned in response.
 
 ![view_booking](https://user-images.githubusercontent.com/39860389/164369128-1815827e-886e-43ea-b66b-7e54e8f70835.png)
 
