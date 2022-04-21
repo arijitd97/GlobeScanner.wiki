@@ -78,6 +78,115 @@ Users have to login with their email,password and role(Tourist/Guide) to the app
 
 ***
 
+## Check user profile
+
+Tourists and guides will both have access to see their account profile.
+
+> <img width="878" alt="Screen Shot 2022-04-20 at 9 16 05 PM" src="https://user-images.githubusercontent.com/56683039/164352379-c2711986-dc9c-477b-b866-a9fe81935826.png">
+
+**Output For Guide profile**
+
+> <img width="509" alt="Screen Shot 2022-04-20 at 10 32 40 PM" src="https://user-images.githubusercontent.com/56683039/164360043-25e17d87-f230-4ab7-a27e-ceec7688afa4.png">
+
+**Output for Tourist profile**
+
+> <img width="498" alt="Screen Shot 2022-04-20 at 10 41 20 PM" src="https://user-images.githubusercontent.com/56683039/164361012-77efeeb3-4bc3-4ddb-a617-7c483bd45ac2.png">
+
+**Error responses for checking user profile:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
+
+
+
+***
+
+## Edit Tourist Profile
+
+Tourists have access to edit details on their account profile.
+
+> <img width="707" alt="Screen Shot 2022-04-20 at 11 10 42 PM" src="https://user-images.githubusercontent.com/56683039/164364457-dc21c81e-784a-4656-80d5-2d3a0e620e2b.png">
+
+**Output**
+> <img width="454" alt="Screen Shot 2022-04-20 at 11 13 58 PM" src="https://user-images.githubusercontent.com/56683039/164364602-d26cf0d6-1577-4245-be42-02d7a7cef471.png">
+
+**Error responses for editing tourist profile:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+**Condition: If input request does not satisfy data constraints**
+
+    {
+        "error": "invalid input"
+
+    } 
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
+
+
+***
+
+
+## Edit Guide Profile
+
+> <img width="688" alt="Screen Shot 2022-04-21 at 12 34 46 AM" src="https://user-images.githubusercontent.com/56683039/164372782-85c3d325-174f-454b-ae9e-27b7c565c23f.png">
+
+**Output**
+
+> <img width="421" alt="Screen Shot 2022-04-21 at 12 35 23 AM" src="https://user-images.githubusercontent.com/56683039/164372854-48ecec5f-d585-4676-9637-9568142a597c.png">
+
+**Error responses for editing guide profile:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+**Condition: If input request does not satisfy data constraints**
+
+    {
+        "error": "invalid input"
+
+    } 
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
+
+
+
+
+
+
+
+
+***
 
 ## Search places:
 
@@ -292,81 +401,6 @@ Tourists can view comments for a given package
 
 ***
 
-## Check user profile
-
-Tourists and guides will both have access to see their account profile.
-
-> <img width="878" alt="Screen Shot 2022-04-20 at 9 16 05 PM" src="https://user-images.githubusercontent.com/56683039/164352379-c2711986-dc9c-477b-b866-a9fe81935826.png">
-
-**Output For Guide profile**
-
-> <img width="509" alt="Screen Shot 2022-04-20 at 10 32 40 PM" src="https://user-images.githubusercontent.com/56683039/164360043-25e17d87-f230-4ab7-a27e-ceec7688afa4.png">
-
-**Output for Tourist profile**
-
-> <img width="498" alt="Screen Shot 2022-04-20 at 10 41 20 PM" src="https://user-images.githubusercontent.com/56683039/164361012-77efeeb3-4bc3-4ddb-a617-7c483bd45ac2.png">
-
-**Error responses for checking user profile:**
-
-**Condition: Error in authorization token (not binding the required conditions).**
-
-    {
-       "error": "Unauthorized"
-
-    }
-
-**Condition: Unknown error**
-
-    {
-        "error": "Internal server error."
-
-    }
-
-
-
-***
-## Edit Tourist Profile
-
-Tourists have access to edit details on their account profile.
-
-> <img width="707" alt="Screen Shot 2022-04-20 at 11 10 42 PM" src="https://user-images.githubusercontent.com/56683039/164364457-dc21c81e-784a-4656-80d5-2d3a0e620e2b.png">
-
-**Output**
-> <img width="454" alt="Screen Shot 2022-04-20 at 11 13 58 PM" src="https://user-images.githubusercontent.com/56683039/164364602-d26cf0d6-1577-4245-be42-02d7a7cef471.png">
-
-**Error responses for editing tourist profile:**
-
-**Condition: Error in authorization token (not binding the required conditions).**
-
-    {
-       "error": "Unauthorized"
-
-    }
-
-**Condition: If input request does not satisfy data constraints**
-
-    {
-        "error": "invalid input"
-
-    } 
-
-**Condition: Unknown error**
-
-    {
-        "error": "Internal server error."
-
-    }
-
-
-
-
-
-
-***
-
-## Edit Guide Profile
-
-> ![update_guide_profile](https://user-images.githubusercontent.com/39860389/164367776-6558cb13-1ca7-4fbf-bd77-22345e40f761.png)
 
 # logout
 
