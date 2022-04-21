@@ -218,3 +218,86 @@ Tourists can book any available tour package for a location.
 10. Guides can see the packages they have added on their profile.
 11. Tourists can add reviews of any tour packages that they have booked.
 
+# Tourists can search packages based on location
+## Success Response for searchPackages based on location:
+Code : 200 OK
+Example:
+{
+}
+# Error responses :
+**Condition: The user authentication fails**
+
+       {
+           "error": "Unauthorized",
+       }
+
+**Condition: User gives the null or invalid location**
+
+       {
+            "error": "Please enter a valid location name."
+       }
+
+**Condition: If there are no packages for the user searched location**
+
+       {
+            "error": "No package currently available for this location."
+       }
+
+
+
+# Get the Packages added by Guide
+## Success Response
+Code : 200 OK
+Example:
+{
+}
+## Error responses :
+**Condition: The user authentication fails**
+
+    {
+       "unauthorized"
+    }
+
+
+**Condition: Only guides can add and fetch packages created by them**
+### Code : 500
+
+    {
+       "User needs to be a Guide. Please register as a Guide."
+    }
+
+**Condition: If no packages were added by the Guide**
+    
+     {
+         "No package currently available for this user."
+     }
+
+
+# View Bookings of Tourist
+## Success Response
+ Code : 200 OK
+Example:
+{
+}
+## Error responses :
+
+**Condition: The user authentication fails**
+
+     {
+        "unauthorized"
+     }
+
+**Condition: User needs to be a Tourist to view his bookings**
+ 
+     {
+        "error": "User needs to be a Tourist."
+     }
+
+**Condition: Unknown error**
+
+     {
+        "error": "Error occured. Please try again."
+     }
+
+
+
