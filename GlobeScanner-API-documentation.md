@@ -207,8 +207,14 @@ Tourists and guides will both have access to see their account profile.
 
 > <img width="878" alt="Screen Shot 2022-04-20 at 9 16 05 PM" src="https://user-images.githubusercontent.com/56683039/164352379-c2711986-dc9c-477b-b866-a9fe81935826.png">
 
-**Output**
+**Output For Guide profile**
+
 > <img width="509" alt="Screen Shot 2022-04-20 at 10 32 40 PM" src="https://user-images.githubusercontent.com/56683039/164360043-25e17d87-f230-4ab7-a27e-ceec7688afa4.png">
+
+**Output for Tourist profile**
+
+> <img width="498" alt="Screen Shot 2022-04-20 at 10 41 20 PM" src="https://user-images.githubusercontent.com/56683039/164361012-77efeeb3-4bc3-4ddb-a617-7c483bd45ac2.png">
+
 
 
 
