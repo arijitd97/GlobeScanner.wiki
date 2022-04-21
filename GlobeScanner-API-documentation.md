@@ -249,6 +249,18 @@ Guides can see the packages they have added on their profile.
 
 Tourists can add reviews of any tour packages that they have booked.
 
+![add_comments](https://user-images.githubusercontent.com/39860389/164367384-9715d99c-3930-491e-9d01-f4dea6e87e8f.png)
+
+# Get Package Comments
+
+Tourists can view comments for a given package
+
+![get_package_comments](https://user-images.githubusercontent.com/39860389/164367505-5884ca4a-99a8-4e77-a6ff-f6e3fb914665.png)
+
+# Display Comments written by user himself
+
+![my_comments](https://user-images.githubusercontent.com/39860389/164367598-a01c9de1-1cc9-4757-8bf5-02cc02813004.png)
+
 ***
 
 ## Check user profile
@@ -323,5 +335,20 @@ Tourists have access to edit details on their account profile.
 
 ***
 
+
+
+# logout
+
+![logout](https://user-images.githubusercontent.com/39860389/164367661-8684c9ca-5738-4b81-84f1-911040938f0c.png)
+
+
+#refresh
+
+![refresh](https://user-images.githubusercontent.com/39860389/164367689-f816cc4f-44c7-4b3f-a53f-e3b9cec18775.png)
+
+
+# update Guide Profile
+
+![update_guide_profile](https://user-images.githubusercontent.com/39860389/164367776-6558cb13-1ca7-4fbf-bd77-22345e40f761.png)
 
 
