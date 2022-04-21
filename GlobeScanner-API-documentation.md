@@ -201,15 +201,29 @@ Tourists/Guides can view tour packages available for the place they have searche
 ***
 
 
-
-
-***
-
 ## Book Packages
 
 Tourists can book any available tour package for a location.
 
 ![book_packages](https://user-images.githubusercontent.com/39860389/164369087-1e0f9317-0c10-42bb-985d-8122dc9c7963.png)
+
+**Error responses for book packages:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
 
 
 
