@@ -450,9 +450,9 @@ Tourists can add reviews of any tour packages that they have booked.
 ***
 
 
-# Get Package Comments
+## Get Package Comments
 
-Tourists can view comments for a given package
+Cooments for any package can be viewed by sending the packageId in request to server.
 
 ![get_package_comments](https://user-images.githubusercontent.com/39860389/164367505-5884ca4a-99a8-4e77-a6ff-f6e3fb914665.png)
 
@@ -473,19 +473,12 @@ Tourists can view comments for a given package
 ***
 
 
-# Display Comments written by user himself
-
-![my_comments](https://user-images.githubusercontent.com/39860389/164367598-a01c9de1-1cc9-4757-8bf5-02cc02813004.png)
-
-***
-
-
-# logout
+## logout
 
 ![logout](https://user-images.githubusercontent.com/39860389/164367661-8684c9ca-5738-4b81-84f1-911040938f0c.png)
 
 
-# refresh
+## refresh
 
 ![refresh](https://user-images.githubusercontent.com/39860389/164367689-f816cc4f-44c7-4b3f-a53f-e3b9cec18775.png)
 
