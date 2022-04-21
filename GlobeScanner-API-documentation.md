@@ -342,7 +342,9 @@ Tourists have access to edit details on their account profile.
 
 ***
 
+## Edit Guide Profile
 
+> ![update_guide_profile](https://user-images.githubusercontent.com/39860389/164367776-6558cb13-1ca7-4fbf-bd77-22345e40f761.png)
 
 # logout
 
@@ -354,8 +356,6 @@ Tourists have access to edit details on their account profile.
 ![refresh](https://user-images.githubusercontent.com/39860389/164367689-f816cc4f-44c7-4b3f-a53f-e3b9cec18775.png)
 
 
-# update Guide Profile
 
-![update_guide_profile](https://user-images.githubusercontent.com/39860389/164367776-6558cb13-1ca7-4fbf-bd77-22345e40f761.png)
 
 
