@@ -14,6 +14,9 @@ Users can register as a tourist or guide to the application with their username,
 
 > <img width="484" alt="Screen Shot 2022-04-20 at 7 44 13 PM" src="https://user-images.githubusercontent.com/56683039/164342354-2eae74ae-93e0-4eb8-ad24-e597ee66f301.png">
 
+
+
+
 **Error responses for sign up:**
 
 **Condition: password length is not in between 6 to 20 characters.**
@@ -235,6 +238,7 @@ Tourists and guides will both have access to see their account profile.
 
 Tourists and guides will both have access to edit details on their account profile.
 
+![image](https://user-images.githubusercontent.com/39860389/164363943-58838a73-43fd-4e24-8ff2-72c964cbe67c.png)
 
 ***
 
