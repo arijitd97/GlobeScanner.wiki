@@ -207,6 +207,10 @@ Tourists and guides will both have access to see their account profile.
 
 > <img width="878" alt="Screen Shot 2022-04-20 at 9 16 05 PM" src="https://user-images.githubusercontent.com/56683039/164352379-c2711986-dc9c-477b-b866-a9fe81935826.png">
 
+**Output**
+> <img width="509" alt="Screen Shot 2022-04-20 at 10 32 40 PM" src="https://user-images.githubusercontent.com/56683039/164360043-25e17d87-f230-4ab7-a27e-ceec7688afa4.png">
+
+
 
 ***
 
@@ -224,39 +228,7 @@ Code : 200 OK
 Example:
 {
 }
-# Error responses :
-**Condition: The user authentication fails**
 
-       {
-           "error": "Unauthorized",
-       }
-
-**Condition: User gives the null or invalid location**
-
-       {
-            "error": "Please enter a valid location name."
-       }
-
-**Condition: If there are no packages for the user searched location**
-
-       {
-            "error": "No package currently available for this location."
-       }
-
-
-
-# Get the Packages added by Guide
-## Success Response
-Code : 200 OK
-Example:
-{
-}
-## Error responses :
-**Condition: The user authentication fails**
-
-    {
-       "unauthorized"
-    }
 
 
 **Condition: Only guides can add and fetch packages created by them**
