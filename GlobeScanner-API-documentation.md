@@ -162,16 +162,57 @@ Tourists/Guides can view tour packages available for the place they have searche
 
 > <img width="585" alt="Screen Shot 2022-04-20 at 9 04 04 PM" src="https://user-images.githubusercontent.com/56683039/164351163-da31d1e6-fdb6-437f-b9d4-5807167c1050.png">
 
+**Error responses for search packages:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+
+**Condition: When location name is not valid.**
+
+    {
+        "error": "Please enter a valid location name."
+
+    }
+
+**Condition: When no packages are available for the searched location.**
+
+    {
+        "error": "No package currently available for this location."
+
+    }
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
+
+
+
+***
 
 
 
 
+
+## Check user profile
+
+Tourists and guides will both have access to see their account profile.
+
+> <img width="878" alt="Screen Shot 2022-04-20 at 9 16 05 PM" src="https://user-images.githubusercontent.com/56683039/164352379-c2711986-dc9c-477b-b866-a9fe81935826.png">
+
+
+***
 
 ## Book Packages
 
 Tourists can book any available tour package for a location.
-
-7. Tourists and guides will both have access to see their account profile.
 8. Tourists and guides will both have access to edit details on their account profile.
 9. Tourists can see their booked packages on their profile.
 10. Guides can see the packages they have added on their profile.
