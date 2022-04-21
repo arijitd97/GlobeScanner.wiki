@@ -209,12 +209,18 @@ Tourists/Guides can view tour packages available for the place they have searche
 
 Tourists can book any available tour package for a location.
 
+![book_packages](https://user-images.githubusercontent.com/39860389/164369087-1e0f9317-0c10-42bb-985d-8122dc9c7963.png)
+
+
 
 ***
 
 ## View Bookings
 
 Tourists can see their booked packages on their profile.
+
+![view_booking](https://user-images.githubusercontent.com/39860389/164369128-1815827e-886e-43ea-b66b-7e54e8f70835.png)
+
 
 
 **Error responses for view bookings:**
@@ -242,6 +248,7 @@ Tourists can see their booked packages on their profile.
 ## Fetch Own Packages
 
 Guides can see the packages they have added on their profile.
+
 
 ***
 
