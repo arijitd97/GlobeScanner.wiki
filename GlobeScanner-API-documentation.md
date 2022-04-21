@@ -521,6 +521,9 @@ Tourists can fetch all the comments given by him
 Users can logout by giving the Acess token in the Authorization
 
 ![logout](https://user-images.githubusercontent.com/39860389/164367661-8684c9ca-5738-4b81-84f1-911040938f0c.png)
+
+**Error responses for logout:**
+
 **Condition: The user authentication fails**
 
      {
@@ -534,6 +537,7 @@ Users can refresh and get a new Access token and Refresh token when the Access t
 
 ![refresh](https://user-images.githubusercontent.com/39860389/164367689-f816cc4f-44c7-4b3f-a53f-e3b9cec18775.png)
 
+**Error responses for refresh:**
 
 **Condition: The user authentication fails**
 
