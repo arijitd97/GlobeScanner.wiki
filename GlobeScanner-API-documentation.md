@@ -427,11 +427,51 @@ Tourists can add reviews of any tour packages that they have booked.
 
 ![add_comments](https://user-images.githubusercontent.com/39860389/164367384-9715d99c-3930-491e-9d01-f4dea6e87e8f.png)
 
+**Error responses for adding comments:**
+
+**Condition: The user authentication fails**
+
+     {
+        "unauthorized"
+     }
+
+**Condition: When user is not a tourist**
+ 
+     {
+        "error": "User needs to be a Tourist."
+     }
+
+**Condition: Unknown error**
+
+     {
+        "error": "Error occured. Please try again."
+     }
+
+***
+
+
 # Get Package Comments
 
 Tourists can view comments for a given package
 
 ![get_package_comments](https://user-images.githubusercontent.com/39860389/164367505-5884ca4a-99a8-4e77-a6ff-f6e3fb914665.png)
+
+**Error responses for viewing comments:**
+
+**Condition: The user authentication fails**
+
+     {
+        "unauthorized"
+     }
+
+**Condition: Unknown error**
+
+     {
+        "error": "Error occured. Please try again."
+     }
+
+***
+
 
 # Display Comments written by user himself
 
