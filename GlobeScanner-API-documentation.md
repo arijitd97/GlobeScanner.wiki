@@ -234,11 +234,44 @@ Tourists and guides will both have access to see their account profile.
 
 
 ***
-## Edit User Profile
+## Edit Tourist Profile
 
-Tourists and guides will both have access to edit details on their account profile.
+Tourists have access to edit details on their account profile.
 
-![image](https://user-images.githubusercontent.com/39860389/164363943-58838a73-43fd-4e24-8ff2-72c964cbe67c.png)
+> <img width="707" alt="Screen Shot 2022-04-20 at 11 10 42 PM" src="https://user-images.githubusercontent.com/56683039/164364457-dc21c81e-784a-4656-80d5-2d3a0e620e2b.png">
+
+**Output**
+> <img width="454" alt="Screen Shot 2022-04-20 at 11 13 58 PM" src="https://user-images.githubusercontent.com/56683039/164364602-d26cf0d6-1577-4245-be42-02d7a7cef471.png">
+
+**Error responses for editing tourist profile:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+**Condition: If input request does not satisfy data constraints**
+
+    {
+        "error": "invalid input"
+
+    } 
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
+
+
+
+
+
+
+
 
 ***
 
@@ -285,9 +318,6 @@ Guides can see the packages they have added on their profile.
 ## Add comments
 
 Tourists can add reviews of any tour packages that they have booked.
-
-![image](https://user-images.githubusercontent.com/39860389/164364619-40eac8d1-5b1c-4987-85c0-8b43ed0aa105.png)
-
 
 ***
 
