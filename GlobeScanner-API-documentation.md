@@ -198,9 +198,6 @@ Tourists/Guides can view tour packages available for the place they have searche
 ***
 
 
-
-
-
 ## Check user profile
 
 Tourists and guides will both have access to see their account profile.
@@ -215,10 +212,26 @@ Tourists and guides will both have access to see their account profile.
 
 > <img width="498" alt="Screen Shot 2022-04-20 at 10 41 20 PM" src="https://user-images.githubusercontent.com/56683039/164361012-77efeeb3-4bc3-4ddb-a617-7c483bd45ac2.png">
 
+**Error responses for checking user profile:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
 
 
 
 ***
+
 
 ## Book Packages
 
