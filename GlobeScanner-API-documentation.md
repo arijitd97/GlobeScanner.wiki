@@ -330,7 +330,7 @@ Tourists can book any available tour package for a location. Based on the packag
 **Condition: When user is not a tourist.**
 
     {
-       "error": "User needs to be a Guide. Please register as a Guide."
+       "error": "User needs to be a Tourist. Please register as a tourist."
 
     }
 
