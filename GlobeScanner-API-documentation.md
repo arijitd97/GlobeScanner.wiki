@@ -236,41 +236,18 @@ Tourists and guides will both have access to see their account profile.
 ## Book Packages
 
 Tourists can book any available tour package for a location.
-8. Tourists and guides will both have access to edit details on their account profile.
-9. Tourists can see their booked packages on their profile.
-10. Guides can see the packages they have added on their profile.
-11. Tourists can add reviews of any tour packages that they have booked.
-
-# Tourists can search packages based on location
-## Success Response for searchPackages based on location:
-Code : 200 OK
-Example:
-{
-}
 
 
+## Edit User Profile
 
-**Condition: Only guides can add and fetch packages created by them**
-### Code : 500
+Tourists and guides will both have access to edit details on their account profile.
 
-    {
-       "User needs to be a Guide. Please register as a Guide."
-    }
+## View Bookings
 
-**Condition: If no packages were added by the Guide**
-    
-     {
-         "No package currently available for this user."
-     }
+Tourists can see their booked packages on their profile.
 
 
-# View Bookings of Tourist
-## Success Response
- Code : 200 OK
-Example:
-{
-}
-## Error responses :
+**Error responses for view bookings:**
 
 **Condition: The user authentication fails**
 
@@ -290,5 +267,23 @@ Example:
         "error": "Error occured. Please try again."
      }
 
+
+
+## Fetch Own Packages
+
+Guides can see the packages they have added on their profile.
+
+
+## Add comments
+
+Tourists can add reviews of any tour packages that they have booked.
+
+
+# View Bookings of Tourist
+## Success Response
+ Code : 200 OK
+Example:
+{
+}
 
 
