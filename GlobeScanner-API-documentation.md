@@ -116,11 +116,36 @@ Guides can add tour packages for any location.
 
 > <img width="560" alt="Screen Shot 2022-04-20 at 8 48 09 PM" src="https://user-images.githubusercontent.com/56683039/164349693-03ce5e62-a13b-4ace-a571-da3b9a16ef72.png">
 
+**Error responses for add packages:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
 
 
+**Condition: When request is not made by a guide**
 
+    {
+        "error": "User needs to be a Guide. Please register as a Guide."
 
+    }
 
+**Condition: If input request does not satisfy data constraints**
+
+    {
+        "error": "incorrect parameters"
+
+    }
+
+**Condition: Unknown error**
+
+    {
+        "error": "Internal server error."
+
+    }
 
 
 
@@ -131,12 +156,20 @@ Guides can add tour packages for any location.
 
 Tourists/Guides can view tour packages available for the place they have searched.
 
+> <img width="901" alt="Screen Shot 2022-04-20 at 9 03 12 PM" src="https://user-images.githubusercontent.com/56683039/164351097-80aa78c5-9b35-446c-a463-d12337827dab.png">
+
+**Output**
+
+> <img width="585" alt="Screen Shot 2022-04-20 at 9 04 04 PM" src="https://user-images.githubusercontent.com/56683039/164351163-da31d1e6-fdb6-437f-b9d4-5807167c1050.png">
+
+
+
 
 
 
 ## Book Packages
 
-Tourists can book any available tour package.
+Tourists can book any available tour package for a location.
 
 7. Tourists and guides will both have access to see their account profile.
 8. Tourists and guides will both have access to edit details on their account profile.
