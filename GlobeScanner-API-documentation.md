@@ -457,6 +457,7 @@ Tourists can add reviews of any tour packages that they have booked.
 ***
 
 
+
 ## Get Package Comments
 
 Cooments for any package can be viewed by sending the packageId in request to server.
@@ -484,17 +485,74 @@ Cooments for any package can be viewed by sending the packageId in request to se
 
 ***
 
+## Fetch user Comments
+
+Tourists can fetch all the comments given by him
+
+![my_comments](https://user-images.githubusercontent.com/39860389/164466658-8c4cef60-cabb-4ec6-a5c9-215f7271e0d7.png)
+
+
+
+**Error responses for adding comments:**
+
+**Condition: The user authentication fails**
+
+     {
+        "unauthorized"
+     }
+
+**Condition: When user is not a tourist**
+ 
+     {
+        "error": "User needs to be a tourist."
+     }
+
+**Condition: Unknown error**
+
+     {
+        "error": "Error occured. Please try again."
+     }
+
+***
+
 
 ## logout
 
+Users can logout by giving the Acess token in the Authorization
+
 ![logout](https://user-images.githubusercontent.com/39860389/164367661-8684c9ca-5738-4b81-84f1-911040938f0c.png)
+**Condition: The user authentication fails**
+
+     {
+        "unauthorized"
+     }
 
 
 ## refresh
 
+Users can refresh and get a new Access token and Refresh token when the Access token is expired
+
 ![refresh](https://user-images.githubusercontent.com/39860389/164367689-f816cc4f-44c7-4b3f-a53f-e3b9cec18775.png)
 
 
+**Condition: The user authentication fails**
 
+     {
+        "unauthorized"
+     }
+
+**Condition: When the Refresh token is expired**
+ 
+     {
+        "error": "Refresh token expired"
+     }
+
+**Condition: Unknown error**
+
+     {
+        "error": "Error occured"
+     }
+
+***
 
 
