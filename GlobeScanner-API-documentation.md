@@ -51,6 +51,7 @@ Users have to login with their email,password and role(Tourist/Guide) to the app
 **Error responses for login:**
 
 **Condition: Error in input parameters (not binding the required conditions).**
+
     {
        "error": "incorrect input parameters"
 
@@ -85,9 +86,10 @@ Tourists and Tour guides can look up for the places to see in an area.
 
 ><img width="937" alt="Screen Shot 2022-04-20 at 8 26 58 PM" src="https://user-images.githubusercontent.com/56683039/164345866-4d173ed7-0073-4b91-b7ea-9b65c5d4fe7e.png">
 
-**Error responses for login:**
+**Error responses for search places:**
 
 **Condition: Error in authorization token (not binding the required conditions).**
+
     {
        "error": "Unauthorized"
 
@@ -104,15 +106,38 @@ Tourists and Tour guides can look up for the places to see in an area.
 
 ***
 
+## Add Packages
+
+Guides can add tour packages for any location.
+
+> <img width="695" alt="Screen Shot 2022-04-20 at 8 46 58 PM" src="https://user-images.githubusercontent.com/56683039/164349631-cda9d50c-4bfb-408c-9891-af95fbfa3ec9.png">
+
+**Output**
+
+> <img width="560" alt="Screen Shot 2022-04-20 at 8 48 09 PM" src="https://user-images.githubusercontent.com/56683039/164349693-03ce5e62-a13b-4ace-a571-da3b9a16ef72.png">
+
+
+
+
+
+
+
+
+
+***
+
+
 ## Search Packages
 
 Tourists/Guides can view tour packages available for the place they have searched.
 
 
+
+
 ## Book Packages
 
 Tourists can book any available tour package.
-6. Guides can add tour packages for any location and also view tour packages already added for the same location.
+
 7. Tourists and guides will both have access to see their account profile.
 8. Tourists and guides will both have access to edit details on their account profile.
 9. Tourists can see their booked packages on their profile.
