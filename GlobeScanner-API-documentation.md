@@ -265,12 +265,44 @@ Guides can add tour packages for any location.
 
 ## Fetch Own Packages
 
-Guides can see the packages they have added on their profile.
+Guides can see all the tour packages they have added on their profile.
+
 > <img width="889" alt="Screen Shot 2022-04-21 at 12 43 11 AM" src="https://user-images.githubusercontent.com/56683039/164373645-7b2abf37-7b84-4aaf-b1b0-283998b17a3b.png">
 
 **Output**
 > <img width="537" alt="Screen Shot 2022-04-21 at 12 44 00 AM" src="https://user-images.githubusercontent.com/56683039/164373705-31c460ff-1307-4f63-b2b8-0245c2434594.png">
 
+**Error responses for viewing added packages:**
+
+**Condition: Error in authorization token (not binding the required conditions).**
+
+    {
+       "error": "Unauthorized"
+
+    }
+
+
+**Condition: When request is not made by a guide.**
+
+    {
+        "error": "User needs to be a Guide. Please register as a Guide."
+
+    }
+
+**Condition: When no packages are available for the searched location.**
+
+    {
+        "error": "No package currently available for this user."
+
+    }
+
+
+**Condition: Unknown error.**
+
+    {
+        "error": "Internal server error."
+
+    }
 
 
 
