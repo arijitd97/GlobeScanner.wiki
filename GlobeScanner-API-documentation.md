@@ -201,6 +201,56 @@ Tourists/Guides can view tour packages available for the place they have searche
 ***
 
 
+
+
+***
+
+## Book Packages
+
+Tourists can book any available tour package for a location.
+
+
+***
+
+## View Bookings
+
+Tourists can see their booked packages on their profile.
+
+
+**Error responses for view bookings:**
+
+**Condition: The user authentication fails**
+
+     {
+        "unauthorized"
+     }
+
+**Condition: User needs to be a Tourist to view his bookings**
+ 
+     {
+        "error": "User needs to be a Tourist."
+     }
+
+**Condition: Unknown error**
+
+     {
+        "error": "Error occured. Please try again."
+     }
+
+***
+
+## Fetch Own Packages
+
+Guides can see the packages they have added on their profile.
+
+***
+
+## Add comments
+
+Tourists can add reviews of any tour packages that they have booked.
+
+***
+
 ## Check user profile
 
 Tourists and guides will both have access to see their account profile.
@@ -270,54 +320,6 @@ Tourists have access to edit details on their account profile.
 
 
 
-
-
-
-***
-
-## Book Packages
-
-Tourists can book any available tour package for a location.
-
-
-***
-
-## View Bookings
-
-Tourists can see their booked packages on their profile.
-
-
-**Error responses for view bookings:**
-
-**Condition: The user authentication fails**
-
-     {
-        "unauthorized"
-     }
-
-**Condition: User needs to be a Tourist to view his bookings**
- 
-     {
-        "error": "User needs to be a Tourist."
-     }
-
-**Condition: Unknown error**
-
-     {
-        "error": "Error occured. Please try again."
-     }
-
-***
-
-## Fetch Own Packages
-
-Guides can see the packages they have added on their profile.
-
-***
-
-## Add comments
-
-Tourists can add reviews of any tour packages that they have booked.
 
 ***
 
