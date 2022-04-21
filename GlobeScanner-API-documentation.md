@@ -516,7 +516,7 @@ Tourists can fetch all the comments given by him
 ***
 
 
-## logout
+## Logout
 
 Users can logout by giving the Acess token in the Authorization
 
@@ -531,7 +531,7 @@ Users can logout by giving the Acess token in the Authorization
      }
 
 
-## refresh
+## Refresh
 
 Users can refresh and get a new Access token and Refresh token when the Access token is expired
 
