@@ -286,6 +286,9 @@ Guides can see the packages they have added on their profile.
 
 Tourists can add reviews of any tour packages that they have booked.
 
+![image](https://user-images.githubusercontent.com/39860389/164364619-40eac8d1-5b1c-4987-85c0-8b43ed0aa105.png)
+
+
 ***
 
 
