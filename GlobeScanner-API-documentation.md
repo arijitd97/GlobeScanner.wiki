@@ -425,7 +425,14 @@ Tourists can see their booked packages on their profile. Based on the email extr
 
 Tourists can add reviews of any tour packages that they have booked.
 
-![add_comments](https://user-images.githubusercontent.com/39860389/164367384-9715d99c-3930-491e-9d01-f4dea6e87e8f.png)
+> <img width="697" alt="Screen Shot 2022-04-21 at 1 12 58 AM" src="https://user-images.githubusercontent.com/56683039/164376971-4d396712-a344-4ae7-a4d6-e2dbaa12bc33.png">
+
+
+
+**Output**
+
+> <img width="927" alt="Screen Shot 2022-04-21 at 1 10 59 AM" src="https://user-images.githubusercontent.com/56683039/164376949-6a3f07eb-39c9-4c85-8ec2-0e50fadbc4f6.png">
+
 
 **Error responses for adding comments:**
 
